@@ -50,19 +50,13 @@ Your body is your character. Your discipline is your power. Your journey starts 
 
 ## 📸 Screenshots
 
-Explore the ForgeHunter interface across its main modules.
+Add current screenshots from the app to the `screenshots/` directory and update the image paths below.
 
-| Story & Habits | Hunter Protocol |
-|:---:|:---:|
-| ![Story and habits screen](screenshots/story-habits.webp) | ![Hunter protocol screen](screenshots/hunter-protocol.webp) |
+| Home / Dashboard | Quests | Progress |
+|:---:|:---:|:---:|
+| ![ForgeHunter dashboard](screenshots/dashboard.png) | ![ForgeHunter quests](screenshots/quests.png) | ![ForgeHunter progress](screenshots/progress.png) |
 
-| Training Protocol | Status Window |
-|:---:|:---:|
-| ![Training protocol screen](screenshots/training-protocol.webp) | ![Player status window](screenshots/status-window.webp) |
-
-| Dungeon Gates |
-|:---:|
-| ![Dungeon gates screen](screenshots/dungeon-gates.webp) |
+*Replace these sample paths with your actual screenshot filenames. Remove any screenshot slot that does not have an image.*
 
 ## 🛠️ Built with
 
